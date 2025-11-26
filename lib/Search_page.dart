@@ -48,10 +48,22 @@ class _SearchpageState extends State<Searchpage> {
                   leading: const Icon(Icons.star, color:const Color.fromARGB(255, 10, 68, 98),),
                   title: Text(
                     searchText.isEmpty
-                        ? "Result "
+                        ? "Result : "
                         : "Result: $searchText",
                   ),
                 ),
+                ListTile(
+          leading: Icon(Icons.star,  color:const Color.fromARGB(255, 10, 68, 98)),
+          title: Text("Result 2  : soon"),
+        ),
+        ListTile(
+          leading: Icon(Icons.star,  color:const Color.fromARGB(255, 10, 68, 98)),
+          title: Text("Result 3 : no result"),
+        ),
+        ListTile(
+          leading: Icon(Icons.star, color:const Color.fromARGB(255, 10, 68, 98)),
+          title: Text("Result 4  : nothing"),
+        ),
               
               ],
             ),
