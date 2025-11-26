@@ -11,7 +11,7 @@ void main() {
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: Indexpage(), // هنا نحدد الصفحة الرئيسية
+      home: Indexpage(),
     );
   }
 }

@@ -55,10 +55,10 @@ class _IndexpageState extends State<Indexpage> {
         unselectedItemColor: Colors.grey[600],
         selectedItemColor: Colors.blue[800],
         items: [
-          BottomNavigationBarItem(label: 'الرئيسية', icon: Icon(Icons.home)),
-          BottomNavigationBarItem(label: 'البحث', icon: Icon(Icons.search)),
-          BottomNavigationBarItem(label: 'الاعدادات', icon: Icon(Icons.settings)),
-          BottomNavigationBarItem(label: 'الحساب', icon: Icon(Icons.account_box)),
+          BottomNavigationBarItem(label: 'home', icon: Icon(Icons.home)),
+          BottomNavigationBarItem(label: 'search', icon: Icon(Icons.search)),
+          BottomNavigationBarItem(label: 'setting', icon: Icon(Icons.settings)),
+          BottomNavigationBarItem(label: 'account', icon: Icon(Icons.account_box)),
         ],
       ),
     );
