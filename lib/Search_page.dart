@@ -1,61 +1,17 @@
 import 'package:flutter/material.dart';
 
-class Searchpage extends StatefulWidget {
+class Searchpage extends StatelessWidget {
   const Searchpage({super.key});
 
   @override
-  State<Searchpage> createState() => _SearchpageState();
-}
-
-class _SearchpageState extends State<Searchpage> {
-  TextEditingController controller = TextEditingController();
-  String searchText = "";
-
-  @override
   Widget build(BuildContext context) {
-    return Padding(
-      padding: const EdgeInsets.all(20),
+    return  Center(
       child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          const Text(
-            " Search for an item",
-            style: TextStyle(fontSize: 22, fontWeight: FontWeight.bold),
-          ),
-          const SizedBox(height: 20),
-
-          // Search Field
-          TextField(
-            controller: controller,
-            decoration: const InputDecoration(
-              hintText: "Type your keyword..",
-              border: OutlineInputBorder(),
-              prefixIcon: Icon(Icons.search),
-            ),
-            onChanged: (value) {
-              setState(() {
-                searchText = value;
-              });
-            },
-          ),
-
-          const SizedBox(height: 20),
-
-          // Search Results
-          Expanded(
-            child: ListView(
-              children: [
-                ListTile(
-                  leading: const Icon(Icons.star, color:const Color.fromARGB(255, 10, 68, 98),),
-                  title: Text(
-                    searchText.isEmpty
-                        ? "Result "
-                        : "Result: $searchText",
-                  ),
-                ),
-              
-              ],
-            ),
-          ),
+          Icon(Icons.search,size: 30,color: Colors.grey,),
+          SizedBox(height: 20,),
+          Text('Search page',style: TextStyle(fontSize: 24,color: Colors.grey),)
         ],
       ),
     );

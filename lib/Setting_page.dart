@@ -5,28 +5,15 @@ class Settingpage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-      return ListView(
-      padding: const EdgeInsets.all(20),
-      children: const [
-        ListTile(
-          leading: Icon(Icons.language, color: const Color.fromARGB(255, 10, 68, 98),),
-          title: Text("Language"),
-          subtitle: Text("Englis"),
-        ),
-        Divider(),
-        ListTile(
-          leading: Icon(Icons.notifications, color: const Color.fromARGB(255, 10, 68, 98),),
-          title: Text("Notifications"),
-          subtitle: Text("Enabled"),
-        ),
-        Divider(),
-        ListTile(
-          leading: Icon(Icons.security, color:const Color.fromARGB(255, 10, 68, 98),),
-          title: Text("Privacy"),
-          subtitle: Text(" your account is secure"),
-        ),
-      ],
+    return  Center(
+      child: Column(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: [
+          Icon(Icons.settings,size: 30,color: Colors.grey,),
+          SizedBox(height: 20,),
+          Text('Setting page',style: TextStyle(fontSize: 24,color: Colors.grey),)
+        ],
+      ),
     );
   }
-
 }
